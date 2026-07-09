@@ -1,0 +1,63 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Verdana, sans-serif;
+}
+
+body{
+    background-color: rgba(255, 228, 196, 0.819);
+}
+
+.app-container{
+    max-width: 400px;
+    margin: 80px;
+}
+
+button{
+    margin: 20px 10px;
+    border: none;
+    background-color: rgb(235, 151, 48);
+    padding: 10px;
+    color: white;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.notes{
+    margin-left: 10px;
+    border: none;
+    max-width: 380px;
+}
+
+.notes .note{
+    display: flex;
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid  rgb(235, 151, 48);
+    position: relative;
+}
+
+.note textarea{
+    width: 100%;
+    height: 90px;
+    border: none;
+    outline: none;
+    padding: 5px;
+    background: transparent;
+}
+
+.note i{
+    position: absolute;
+    bottom: 5px;
+    right: 3px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.note i:hover{
+    background-color: rgba(0, 0, 0, 0.248);
+    padding: 5px;
+    border-radius: 50%;
+}
